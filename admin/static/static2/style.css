@@ -1,0 +1,379 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+}
+
+/* HEADER */
+
+/* ================= ENHANCED NAVBAR ================= */
+
+
+.nav a {
+    position: relative;
+    color: #e0e6f0;
+    margin-left: 24px;
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+
+/* Underline animation */
+.nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: #00c6ff;
+    transition: width 0.3s ease;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+    width: 100%;
+}
+
+.nav a:hover {
+    color: #ffffff;
+}
+
+
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    
+    background: linear-gradient(
+        to right,
+        rgba(10, 31, 68, 0.95),
+        rgba(18, 59, 122, 0.95)
+    );
+    backdrop-filter: blur(6px);
+}
+
+.logo {
+    color: #fff;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    color: #fff;
+    font-size: 26px;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, #0a1f44, #123b7a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+    text-align: center;
+}
+
+.hero-content {
+    color: #fff;
+    max-width: 900px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.trust-line {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+}
+
+/* COURSE SECTIONS */
+.course-section {
+    padding: 80px 50px;
+    background: #fff;
+}
+
+.course-section.alt {
+    background: #f0f3fa;
+}
+
+.course-section h2 {
+    font-size: 36px;
+    color: #0a1f44;
+}
+
+.course-desc {
+    margin: 10px 0 30px;
+    color: #555;
+}
+
+.course-details {
+    max-width: 900px;
+}
+
+.course-details ul {
+    list-style: none;
+}
+
+.course-details ul li {
+    padding: 8px 0;
+}
+
+.course-info {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+    color: #0a1f44;
+}
+
+/* CONTACT */
+.contact {
+    padding: 60px;
+    text-align: center;
+}
+
+/* FOOTER */
+.footer {
+    background: #0a1f44;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .menu-icon {
+        display: block;
+    }
+
+    .nav {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #0a1f44;
+        display: none;
+        flex-direction: column;
+        width: 200px;
+    }
+
+    .nav a {
+        margin: 15px;
+    }
+
+    #menu-toggle:checked + .menu-icon + .nav {
+        display: flex;
+    }
+
+    .hero-stats {
+        flex-direction: column;
+    }
+}
+/* ================= COURSE HERO SECTIONS ================= */
+.course-hero {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 100px 50px;
+}
+
+.course-overlay {
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    padding: 40px;
+    border-radius: 16px;
+    max-width: 1000px;
+}
+
+.course-overlay h2 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.course-tagline {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* ================= TOPICS FLEX ================= */
+.topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.topic-card {
+    background: rgba(255,255,255,0.15);
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    backdrop-filter: blur(4px);
+}
+
+/* ================= META INFO ================= */
+.course-meta {
+    display: flex;
+    gap: 25px;
+    font-weight: bold;
+    color: #00c6ff;
+}
+
+/* ================= BACKGROUND IMAGES ================= */
+.java-bg {
+    background-image: url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+}
+
+.python-bg {
+    background-image: url("https://images.unsplash.com/photo-1555949963-aa79dcee981c");
+}
+
+.devops-bg {
+    background-image: url("https://images.unsplash.com/photo-1581092918056-0c4c3acd3789");
+}
+
+.aws-bg {
+    background-image: url("https://images.unsplash.com/photo-1509395176047-4a66953fd231");
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .course-overlay h2 {
+        font-size: 30px;
+    }
+
+    .topics {
+        flex-direction: column;
+    }
+
+    .course-meta {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* ================= HOME BACKGROUND ================= */
+.home-bg {
+    background:
+        linear-gradient(
+            rgba(10, 31, 68, 0.85),
+            rgba(18, 59, 122, 0.85)
+        ),
+        url("https://images.unsplash.com/photo-1519389950473-47ba0277781c");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/* ================= HOME COURSES ================= */
+.home-courses {
+    margin-top: 35px;
+    position: relative;
+    display: inline-block;
+}
+
+.course-label {
+    background: #00c6ff;
+    color: #0a1f44;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.course-list {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    display: none;
+    min-width: 220px;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.course-list a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: #0a1f44;
+    font-weight: 500;
+}
+
+.course-list a:hover {
+    background: #f0f3fa;
+}
+
+/* Show on hover */
+.home-courses:hover .course-list {
+    display: block;
+}
+
+/* Mobile friendly */
+@media (max-width: 768px) {
+    .course-list {
+        position: static;
+        transform: none;
+        margin-top: 10px;
+    }
+
+    .home-courses:hover .course-list {
+        display: block;
+    }
+}
+
+/* ================= NEW COURSE BACKGROUNDS ================= */
+
+.ds-bg {
+    background-image: url("https://images.unsplash.com/photo-1551288049-bebda4e38f71");
+}
+
+.cyber-bg {
+    background-image: url("https://images.unsplash.com/photo-1605902711622-cfb43c4437d1");
+}
+
+.uiux-bg {
+    background-image: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+}
